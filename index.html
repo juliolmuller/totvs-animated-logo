@@ -22,6 +22,29 @@
         width: 100vw;
       }
 
+      .github-corner {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 10;
+
+        line-height: 0;
+        border: 0;
+      }
+
+      .github-corner img {
+        display: block;
+        width: max(200px, min(10vw, 10vh));
+        height: auto;
+
+        transform: scaleX(-1) translateY(-2px);
+        transition: opacity 0.2s ease;
+      }
+
+      .github-corner:hover img {
+        opacity: 0.85;
+      }
+
       .instructions {
         pointer-events: none;
         backdrop-filter: blur(4px);
@@ -64,6 +87,16 @@
   </head>
   <body>
     <div id="container"></div>
+
+    <a
+      class="github-corner"
+      href="https://github.com/juliolmuller/totvs-animated-logo"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="View source on GitHub"
+    >
+      <img src="github-corner.png" alt="" />
+    </a>
 
     <div class="instructions">
       <strong>Scene Controls:</strong><br />
